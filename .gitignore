@@ -1,0 +1,12 @@
+# Build output & large binaries (published as GitHub Release assets, not in git)
+FreePi-Desktop-win-x64/
+FreePi-Desktop-*.zip
+FreePi-Desktop-Setup-*.exe
+FreePi-Desktop-mac-arm64.dmg
+rea-evidence/
+FreePi-Desktop-win-signin.png
+ss.png
+
+# Misc
+*.log
+node_modules/
