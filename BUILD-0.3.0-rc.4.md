@@ -66,6 +66,15 @@ WSL2 Ubuntu 22.04 + WSLg (Linux build), Electron 44.11.5.
 
 - Windows installer: `f071fe4a813154c5aec63131b05c015dea65c74d9fe99c7b3afdde55eba45af6`
 - Linux AppImage: `a4dd7976a0f6f2e16dc5ca594f1fbb6a79ac99b1f3b6a4399f486565e86f1da1`
+- Windows portable ZIP: `2d02594f67a0e893c88d66e0dbc3e7825f8d1c4b513e55506fa9c4055b7c9d3d`
+
+## Portable Windows
+
+`FreePi-Desktop-0.3.0-rc.4-win-x64-portable/` (di `D:\Project\FreePi`) dibuat dari isi installer
+(NSIS) yang di-install silent ke folder sementara, lalu `Uninstall FreePi Desktop.exe` dan teks
+7zip-installer dihapus. ZIP-nya (`402 MB`) diunggah sebagai asset release. Diuji jalankan dengan
+`DSH_HOME` + `--user-data-dir` baru + CDP: title `FreePi Desktop`, `/freepi/pairing` 200, UI workspace
+`FreePi Auto | Medium` tampil.
 
 ## Catatan / keterbatasan
 

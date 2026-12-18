@@ -1,5 +1,6 @@
 # Build output & large binaries (published as GitHub Release assets, not in git)
 FreePi-Desktop-win-x64/
+FreePi-Desktop-*-portable/
 FreePi-Desktop-*.zip
 FreePi-Desktop-Setup-*.exe
 FreePi-Desktop-*-unsigned.exe
