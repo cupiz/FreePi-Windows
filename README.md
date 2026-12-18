@@ -8,7 +8,10 @@ Linux x64, plus arsip port awal dari DMG macOS FreePi Desktop 0.3.6.
 Semua binary ada di halaman **Releases** (tag `v0.3.0-rc.4-win-linux`):
 
 - `FreePi-Desktop-0.3.0-rc.4-win-x64-unsigned.exe` — installer Windows per-user (tidak perlu admin).
+- `FreePi-Desktop-0.3.0-rc.4-win-x64-portable.zip` — versi portable Windows (ekstrak lalu jalankan `FreePi Desktop.exe`).
 - `FreePi-Desktop-0.3.0-rc.4-linux-x86_64-unsigned.AppImage` — AppImage Linux x64.
+
+Folder portable juga tersedia lokal di `D:\Project\FreePi\FreePi-Desktop-0.3.0-rc.4-win-x64-portable\`.
 
 Fitur:
 
